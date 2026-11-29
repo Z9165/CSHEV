@@ -1,6 +1,6 @@
 # דוח הורדות
 
-סה"כ הורדות שנצפו מאז תחילת המעקב: **161**
+סה"כ הורדות שנצפו מאז תחילת המעקב: **162**
 מתוכן בדפוס של סריקה (+1 על כל הקבצים של כמה גרסאות בבת אחת): **20**
 אורך חלון הבדיקה בהורדות האחרונות: חציון 3 דקות, מקסימום 3 דקות
 
@@ -10,6 +10,7 @@
 
 | שעה | הורדות | פירוט |
 |---|---|---|
+| 2026-11-29 14:00 | 1 | OfflineHtmlStudio studio-1.3 ×1 |
 | 2026-11-29 12:00 | 8 | OfflineHtmlStudio studio-1.3 ×5, OfflineHtmlStudio studio-1.2 ×3 |
 | 2026-11-29 07:00 | 1 | OfflineHtmlStudio windows-v1.0.0 ×1 |
 | 2026-11-29 05:00 | 4 | OfflineHtmlStudio studio-1.2 ×4 |
@@ -19,8 +20,7 @@
 | 2026-11-28 21:00 | 1 | OfflineHtmlStudio windows-v1.0.0 ×1 |
 | 2026-11-28 20:00 | 1 | OfflineHtmlStudio windows-v1.0.0 ×1 |
 | 2026-11-28 19:00 | 3 | OfflineHtmlStudio windows-v1.0.0 ×3 |
-| 2026-11-27 14:00 | 4 | OfflineHtmlStudio windows-v1.0.0 ×3, SefarimEditor v2.2.2 ×1 |
-| 2026-11-27 13:00 | 11 | OfflineHtmlStudio windows-v1.0.0 ×9, OfflineHtmlStudio v1.1 ×2 |
+| 2026-11-27 14:00 | 1 | OfflineHtmlStudio windows-v1.0.0 ×1 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
@@ -39,7 +39,7 @@
 | Keep-Screen-On | v1.0.0 | 0 | 0 | 1 | 1 |
 | Keep-Screen-On | v1.0.1 | 0 | 3 | 3 | 3 |
 | OfflineHtmlStudio | studio-1.2 | 1 | 5 | 13 | 13 |
-| OfflineHtmlStudio | studio-1.3 | 1 | 5 | 5 | 5 |
+| OfflineHtmlStudio | studio-1.3 | 1 | 5 | 6 | 6 |
 | OfflineHtmlStudio | v1.1 | 0 | 1 | 7 | 7 |
 | OfflineHtmlStudio | windows-v1.0.0 | 7 | 9 | 12 | 24 |
 | SefarimEditor | search-addon-1.0.0 | 0 | 0 | 0 | 1 |
@@ -56,7 +56,7 @@
 
 | יום | הורדות | מתוכן סריקות |
 |---|---|---|
-| ראשון | 56 | 12 |
+| ראשון | 57 | 12 |
 | שני | 13 | 0 |
 | שלישי | 15 | 8 |
 | רביעי | 13 | 0 |
@@ -83,7 +83,7 @@
 11:00 ███                  2
 12:00 ██████████████████   12
 13:00 █████████████████    11
-14:00 ██████               4
+14:00 ████████             5
 15:00 ███                  2
 16:00                      0
 17:00 ███                  2
