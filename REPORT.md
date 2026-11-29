@@ -21,7 +21,6 @@
 | 2026-11-28 19:00 | 3 | OfflineHtmlStudio windows-v1.0.0 ×3 |
 | 2026-11-27 14:00 | 4 | OfflineHtmlStudio windows-v1.0.0 ×3, SefarimEditor v2.2.2 ×1 |
 | 2026-11-27 13:00 | 11 | OfflineHtmlStudio windows-v1.0.0 ×9, OfflineHtmlStudio v1.1 ×2 |
-| 2026-11-27 12:00 | 1 | OfflineHtmlStudio v1.1 ×1 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
