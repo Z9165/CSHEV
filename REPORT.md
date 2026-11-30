@@ -29,9 +29,6 @@
 | 2026-11-29 03:00 | 1 | OfflineHtmlStudio studio-1.2 ×1 |
 | 2026-11-29 02:00 | 6 | OfflineHtmlStudio studio-1.2 ×5, OfflineHtmlStudio windows-v1.0.0 ×1 |
 | 2026-11-28 23:00 | 5 | OfflineHtmlStudio windows-v1.0.0 ×5 |
-| 2026-11-28 21:00 | 1 | OfflineHtmlStudio windows-v1.0.0 ×1 |
-| 2026-11-28 20:00 | 1 | OfflineHtmlStudio windows-v1.0.0 ×1 |
-| 2026-11-28 19:00 | 2 | OfflineHtmlStudio windows-v1.0.0 ×2 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
