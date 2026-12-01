@@ -25,7 +25,6 @@
 | 2026-11-29 19:00 | 3 | SefarimEditor v2.2.1 ×1, OfflineHtmlStudio studio-1.3 ×1, SefarimEditor v2.2.2 ×1 |
 | 2026-11-29 16:00 | 1 | OfflineHtmlStudio studio-1.3 ×1 |
 | 2026-11-29 14:00 | 1 | OfflineHtmlStudio studio-1.3 ×1 |
-| 2026-11-29 12:00 | 8 | OfflineHtmlStudio studio-1.3 ×5, OfflineHtmlStudio studio-1.2 ×3 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
