@@ -25,7 +25,6 @@
 | 2026-11-30 01:00 | 1 | qr-sms-reader-windows v1.0.0 ×1 |
 | 2026-11-29 20:00 | 1 | SefarimEditor v2.2.2 ×1 |
 | 2026-11-29 19:00 | 3 | SefarimEditor v2.2.1 ×1, OfflineHtmlStudio studio-1.3 ×1, SefarimEditor v2.2.2 ×1 |
-| 2026-11-29 16:00 | 1 | OfflineHtmlStudio studio-1.3 ×1 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
