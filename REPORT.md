@@ -23,9 +23,6 @@
 | 2026-11-30 12:00 | 1 | qr-sms-reader-windows v1.1.0 ×1 |
 | 2026-11-30 11:00 | 2 | qr-sms-reader-windows v1.1.0 ×2 |
 | 2026-11-30 08:00 | 3 | qr-sms-reader-windows v1.1.0 ×3 |
-| 2026-11-30 03:00 | 2 | qr-sms-reader-windows v1.0.0 ×2 |
-| 2026-11-30 02:00 | 1 | qr-sms-reader-windows v1.0.0 ×1 |
-| 2026-11-30 01:00 | 1 | qr-sms-reader-windows v1.0.0 ×1 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
