@@ -20,7 +20,6 @@
 | 2026-12-01 17:00 | 2 | OfflineHtmlStudio windows-v1.0.0 ×2 |
 | 2026-12-01 15:00 | 3 | qr-sms-reader-windows v1.1.0 ×2, BT-Bridge v0.5.2 ×1 |
 | 2026-12-01 14:00 | 2 | qr-sms-reader-windows v1.1.0 ×2 |
-| 2026-12-01 00:00 | 1 | qr-sms-reader-windows v1.1.0 ×1 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
