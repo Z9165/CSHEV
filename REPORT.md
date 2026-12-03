@@ -17,9 +17,6 @@
 | 2026-12-02 18:00 | 2 | tefilat-haderech v1.0 ×2 |
 | 2026-12-02 15:00 | 3 | qr-sms-reader-windows v1.1.0 ×3 |
 | 2026-12-02 10:00 | 1 | qr-sms-reader-windows v1.1.0 ×1 |
-| 2026-12-01 20:00 | 1 | qr-sms-reader-windows v1.1.0 ×1 |
-| 2026-12-01 18:00 | 20 | OfflineHtmlStudio studio-1.4 ×9, OfflineHtmlStudio studio-1.5 ×9, OfflineHtmlStudio windows-v1.0.0 ×2 |
-| 2026-12-01 17:00 | 2 | OfflineHtmlStudio windows-v1.0.0 ×2 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
