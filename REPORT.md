@@ -15,7 +15,6 @@
 | 2026-12-04 07:00 | 1 | BluetoothChat v2.2.14 ×1 |
 | 2026-12-04 00:00 | 1 | qr-sms-reader-windows v1.1.0 ×1 |
 | 2026-12-03 23:00 | 1 | qr-sms-reader-windows v1.1.0 ×1 |
-| 2026-12-03 16:00 | 1 | qr-sms-reader-windows v1.1.0 ×1 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
