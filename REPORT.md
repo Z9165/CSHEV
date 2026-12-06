@@ -12,9 +12,6 @@
 |---|---|---|
 | 2026-12-06 01:00 | 3 | SefarimEditor v2.2.2 ×2, OfflineHtmlStudio studio-1.5 ×1 |
 | 2026-12-06 00:00 | 2 | qr-sms-reader-windows v1.1.0 ×2 |
-| 2026-12-04 10:00 | 1 | OfflineHtmlStudio studio-1.5 ×1 |
-| 2026-12-04 09:00 | 2 | OfflineHtmlStudio studio-1.5 ×2 |
-| 2026-12-04 07:00 | 1 | BluetoothChat v2.2.14 ×1 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
