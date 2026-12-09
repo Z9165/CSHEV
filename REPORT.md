@@ -13,7 +13,6 @@
 | 2026-12-09 16:00 | 1 | OfflineHtmlStudio studio-1.5 ×1 |
 | 2026-12-08 23:00 | 1 | BluetoothChat v2.2.14 ×1 |
 | 2026-12-08 01:00 | 1 | qr-sms-reader-windows v1.1.0 ×1 |
-| 2026-12-07 19:00 | 2 | tefilat-haderech v1.0 ×2 |
 
 ## לפי מהדורה: הורדות אחרי הפרסום
 
